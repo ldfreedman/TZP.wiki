@@ -17,24 +17,24 @@ Give the player(AI) the ability to play an implementation of Carcassonne called 
 Having another iteration of Carcassonne allows players to try another version if the basic Carcassonne becomes too boring.  This story will take approximately three weeks to realize and will entail the development team familiarizing ourselves with the game and collaborating on implementation.  Testing and implementing AI will involve more discussion/research on good software engineering techniques.  
 In order to know if acceptance criteria are met we will ensure the game rules are met and correct point values are awarded. We will also make sure our product successfully communicates with the server and opponent AI.
 
-##|| Sprint Goal ||
+###|| Sprint Goal ||
 Understand domain and business rules.  Also, discuss appropriate architectures and schedule of the development.
 
-##|| Sprint Backlog ||
-System design artifacts:
-   “Clean” architecture
-Development planning artifacts:
-   Testing artifacts(Unit, Integration, end-to-end/acceptance)
-FIT/Fitnesse
-Ubiquitous language (“tiles”, “sub-tiles”, “territory”)
+###|| Sprint Backlog ||
+  + System design artifacts:
+      “Clean” architecture
+  + Development planning artifacts:
+      Testing artifacts(Unit, Integration, end-to-end/acceptance)
+  + FIT/Fitnesse
+  + Ubiquitous language (“tiles”, “sub-tiles”, “territory”)
 
-##|| Sprint Review ||
-We decided to implement “clean” architecture. 
-The team defined the development planning artifacts such as product backlog, use cases, sprint backlog, UML diagrams, Testing
-The team decided on Fitnesse for acceptance testing.
-To avoid confusion, we agreed on a Ubiquitous language
+###|| Sprint Review ||
+  + Decided to implement “clean” architecture. 
+  + Defined the development planning artifacts such as product backlog, use cases, sprint backlog, UML diagrams, Testing
+  + Decided on Fitnesse for acceptance testing.
+  + Agreed on a Ubiquitous language
 
-##|| Sprint Retrospective ||
+###|| Sprint Retrospective ||
 Works: Meeting in person, creating diagrams, agile methods
 
 Does not work: Sharing ideas just over online/group messaging

@@ -3,7 +3,7 @@ TZP (Tiger Zone GrouP) Documentation
 GrouP:  Luis Pino(Luispino), Greg Fussell(GregFussell), Logan Freedman(ldfreedman), Zach Scribner(zscrib0619), Jonathan Moriarty(Jona0thann), Tyler Barkley(TylerBarkley)
 ----------------------------------------------------------------------------------------------------------------------------------------
 ##Sprint 1:
-####Related images:
+####More diagrams:
 <https://docs.google.com/document/d/1i4MMxvVb4MC_t5gfWl8FiJveoRyH1Y95q5A-JuvCzEQ/edit?usp=sharing> 
 ###||Product Backlog||
 Give the player(AI) the ability to play an implementation of Carcassonne called “Tiger Zone”.  The players will have the following capabilities: 
